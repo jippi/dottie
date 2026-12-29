@@ -1,5 +1,5 @@
-charm.land/lipgloss/v2 v2.1.1 h1:F+vKWis9Kz3MFRsbICSDFtT1ZwVL+8f+36Dtg+OpKwc=
-charm.land/lipgloss/v2 v2.1.1/go.mod h1:k79y/56yThpkJvbwyrcHr8MyZF42e84Q5fW9Ibu6LFc=
+charm.land/lipgloss/v2 v2.1.2 h1:Yn5v1rTYVlN1k6apXQYuB/o7aObdOO+688L/kEaS9BU=
+charm.land/lipgloss/v2 v2.1.2/go.mod h1:1FNoEkJ4loqrPl73Ck7ldMfcPPnT7Xv1faZTTfFtR+Q=
 dario.cat/mergo v1.1.0 h1:mBdsyOP8USu56ZQLnsrDprd7Wgl/hXD1W8CTfe5amu8=
 dario.cat/mergo v1.1.0/go.mod h1:07ziSAelSLIMjQtGL68WCitLbCK9edbRHkr83n+RBM8=
 github.com/MakeNowJust/heredoc v1.0.0 h1:cXCdzVdstXyiTqTvfqk9SDHpKNjxuom+DOlyEeQ4pzQ=
